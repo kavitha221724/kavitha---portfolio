@@ -9,7 +9,7 @@ export const projectsData = [
       'A MERN stack clone of BookMyShow with movie listings, seat selection, booking history, and user authentication.',
     tech: ['MongoDB', 'Express', 'React', 'Node.js'],
     category: 'fullstack',
-    featured: true,
+    featured: false,
     liveUrl: '#',
     githubUrl: '#'
   },
@@ -21,7 +21,7 @@ export const projectsData = [
       'A responsive web app built with React frontend and Spring Boot backend, featuring RESTful APIs, CRUD operations, and secure authentication.',
     tech: ['React', 'Spring Boot', 'Java', 'REST API'],
     category: 'fullstack',
-    featured: true,
+    featured: false,
     liveUrl: '#',
     githubUrl: '#'
   },
